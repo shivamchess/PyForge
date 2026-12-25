@@ -1,0 +1,5 @@
+<paths>
+    <cache-path name="shared_plots" path="shared_plots/" />
+    <cache-path name="captures" path="captures/" />
+    <files-path name="projects" path="projects/" />
+</paths>
